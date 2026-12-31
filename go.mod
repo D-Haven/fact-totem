@@ -7,7 +7,7 @@ require (
 	github.com/dgraph-io/badger/v4 v4.5.0
 	github.com/heptiolabs/healthcheck v0.0.0-20211123025425-613501dd5deb
 	github.com/lestrrat-go/jwx/v2 v2.1.3
-	github.com/oklog/ulid/v2 v2.1.0
+	github.com/oklog/ulid/v2 v2.1.2
 	golang.org/x/net v0.55.0
 	gopkg.in/yaml.v3 v3.0.1
 )
